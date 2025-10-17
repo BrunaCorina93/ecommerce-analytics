@@ -1,24 +1,53 @@
-# 🛍️ E-commerce Analytics
+# 🛍️ E-commerce Analytics Dashboard
 
-Sistema completo de Business Intelligence para análise de dados de e-commerce.
+![Dashboard Preview](https://via.placeholder.com/800x400/4F46E5/FFFFFF?text=E-commerce+Analytics+Dashboard)
 
-## 🚀 Funcionalidades
+Um dashboard interativo e completo para análise de dados de e-commerce brasileiro, desenvolvido com Python e Streamlit.
 
-- **📊 Análise SQL** de dados reais de e-commerce
-- **📈 Dashboard Streamlit** com visualizações interativas
-- **🗃️ Banco SQLite** com +100k registros
-- **📋 Consultas analíticas** avançadas
+## 🎯 Funcionalidades
 
-## 🛠️ Tecnologias
+### 📊 Análise Comercial
+- **Métricas Principais**: Vendas, pedidos, ticket médio e clientes
+- **Funil de Vendas**: Análise completa de conversão
+- **Evolução Temporal**: Vendas por mês/trimestre/semana
 
-- Python, SQL, SQLite
-- Streamlit, Plotly, Pandas
-- Power BI (opcional)
-- Dataset: Brazilian E-commerce (Olist)
+### 👥 Segmentação de Clientes  
+- **Análise RFM**: Clientes Ouro, Prata, Bronze e Inativos
+- **Segmentação Inteligente**: Com base em recência, frequência e valor
 
-## 📊 Dataset
+### 📢 Métricas de Marketing
+- **CAC, LTV e ROI**: Indicadores de performance
+- **Análise por Canal**: ROI por tipo de investimento
+- **KPIs de Growth**: Churn rate e retenção
 
-- +99k pedidos
-- +32k produtos  
-- +112k itens vendidos
-- +103k transações de pagamento
+### 💡 Insights Automáticos
+- **5 Insights Inteligentes**: Baseados em análise de dados
+- **Recomendações de Ações**: Planos específicos por prioridade
+- **Alertas de Oportunidades**: Identificação automática
+
+### 🗺️ Análise Geográfica
+- **Mapa Interativo**: Vendas por estado brasileiro
+- **Filtros Regionais**: Análise específica por região
+- **Comparação entre Estados**: Benchmarking geográfico
+
+## 🛠️ Tecnologias Utilizadas
+
+- **Python 3.8+**
+- **Streamlit** - Framework web
+- **Pandas** - Manipulação de dados
+- **Plotly** - Visualizações interativas
+- **SQLite** - Banco de dados
+- **NumPy** - Cálculos numéricos
+
+## 🚀 Como Executar
+
+### Pré-requisitos
+- Python 3.8 ou superior
+- Git instalado
+
+### Instalação
+
+1. **Clone o repositório**:
+```bash
+git clone https://github.com/seu-usuario/ecommerce-analytics.git
+cd ecommerce-analytics
